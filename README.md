@@ -1,4 +1,4 @@
-# Project 60 LPA — private learning workspace
+# private learning workspace
 
 Conditional source release. No hosting account has been created and no deployment or browser build has been verified. The original ZIP is included byte-for-byte under private-source. The importer extracts Markdown, text and CSV documents and checklist rows from the original workbook into private PostgreSQL tables. Binary files and code remain in the original ZIP; diagrams in Mermaid fences are shown as source, not rendered. Do not upload the original archive or seed SQL to a public repository.
 
